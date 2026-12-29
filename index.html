@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KYRGYZ TOUR — Путешествуй по Кыргызстану</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Стили интерактивной карты -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  >
+</head>
+
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="logo">KYRGYZ <span>TOUR</span></div>
+
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#places">Места</a>
+      <a href="#map-section">Карта</a>
+      <a href="#about">О нас</a>
+    </nav>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Открой для себя Кыргызстан</h1>
+      <p>
+        Страна величественных гор, чистых озёр,
+        удивительной природы и древней культуры.
+      </p>
+      <a href="#places" class="hero-btn">Исследовать места</a>
+    </div>
+  </section>
+
+  <!-- КАРТОЧКИ -->
+  <section class="places-section" id="places">
+
+    <div class="section-heading">
+      <h2>Популярные места</h2>
+      <p>Открой самые красивые достопримечательности Кыргызстана</p>
+    </div>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="search"
+        placeholder="Поиск достопримечательностей..."
+      >
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">Все</button>
+      <button class="filter-btn" data-category="lake">Озёра</button>
+      <button class="filter-btn" data-category="mountain">Горы</button>
+      <button class="filter-btn" data-category="history">История</button>
+      <button class="filter-btn" data-category="nature">Природа</button>
+    </div>
+
+    <div id="places-container" class="places-grid"></div>
+
+  </section>
+
+  <!-- КАРТА -->
+  <section class="map-section" id="map-section">
+
+    <div class="section-heading">
+      <h2>Карта Кыргызстана</h2>
+      <p>Посмотри, где находятся достопримечательности</p>
+    </div>
+
+    <div id="map"></div>
+
+  </section>
+
+  <!-- О НАС -->
+  <section class="about" id="about">
+    <h2>О KYRGYZ TOUR</h2>
+
+    <p>
+      KYRGYZ TOUR — туристический сайт, который помогает
+      открывать красивые места Кыргызстана, знакомиться
+      с историей, природой и культурой нашей страны.
+      Путешествуй и открывай Кыргызстан вместе с нами!
+    </p>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer>
+    <p>© 2026 KYRGYZ TOUR. Все права защищены.</p>
+  </footer>
+
+  <!-- ОКНО ПОДРОБНОГО ОПИСАНИЯ -->
+  <div class="modal" id="modal">
+
+    <div class="modal-content">
+
+      <button class="close-modal" id="close-modal">×</button>
+
+      <img id="modal-image" src="" alt="">
+
+      <h2 id="modal-title"></h2>
+
+      <p id="modal-description"></p>
+
+      <h3>История</h3>
+      <p id="modal-history"></p>
+
+      <h3>Что можно посмотреть</h3>
+      <p id="modal-activities"></p>
+
+      <h3>Лучшее время для посещения</h3>
+      <p id="modal-season"></p>
+
+    </div>
+  </div>
+
+  <!-- СНАЧАЛА ПОДКЛЮЧАЕМ LEAFLET -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- ПОТОМ ОСНОВНОЙ JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
