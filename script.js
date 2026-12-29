@@ -41,7 +41,7 @@ const places = [
     category: "history",
     categoryName: "История",
     coords: [40.82, 75.30],
-    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=900",
+    image: "https://cdn-1.aki.kg/127/.storage/ennews/images/Culture/002ed5d80f3f9decb4ab8334446a91b2.jpg",
     short: "Древний каменный караван-сарай на Шёлковом пути.",
     description: "Таш-Рабат — исторический памятник, расположенный в Нарынской области. Это каменное сооружение среди гор, которое привлекает любителей истории и путешествий.",
     history: "Таш-Рабат связывают с историей Великого Шёлкового пути. Он служил местом остановки путешественников и торговых караванов.",
@@ -77,7 +77,7 @@ const places = [
     category: "history",
     categoryName: "История",
     coords: [42.75, 75.25],
-    image: "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=900",
+    image: "https://www.nationsonline.org/gallery/Kyrgyzstan/Burana-Tower-Chuy-Valley-Kyrgyzstan.jpg",
     short: "Историческая башня времён древнего города Баласагун.",
     description: "Башня Бурана — один из известных исторических памятников Кыргызстана. Она расположена недалеко от города Токмок.",
     history: "Башня является частью археологического комплекса древнего города Баласагун, который был важным центром средневековой эпохи.",
@@ -275,7 +275,8 @@ places.forEach(place => {
 
 renderPlaces();
 
-// Обновляем размеры карты после загрузки страницы
+// ОБНОВЛЯЕМ РАЗМЕРЫ КАРТЫ
+
 setTimeout(() => {
   map.invalidateSize();
 }, 300);
