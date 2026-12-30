@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафе и рестораны | KYRGYZ TOUR</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+
+  <style>
+    .cafe-tools {
+      max-width: 850px;
+      margin: 0 auto 35px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .cafe-tools input,
+    .cafe-tools select {
+      padding: 13px 16px;
+      border: 1px solid #d8e0d9;
+      border-radius: 9px;
+      font-size: 15px;
+      background: white;
+      min-width: 220px;
+    }
+
+    .cafe-tools input {
+      flex: 1;
+    }
+
+    .cafe-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 11px;
+      background: #eaf2eb;
+      color: #214b34;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .cafe-card[hidden] {
+      display: none;
+    }
+
+    .cafe-empty {
+      text-align: center;
+      padding: 30px;
+      color: #68766d;
+      display: none;
+    }
+
+    .cafe-empty.visible {
+      display: block;
+    }
+
+    .cafe-intro {
+      max-width: 750px;
+      margin: 0 auto 35px;
+      text-align: center;
+      color: #68766d;
+    }
+
+    @media (max-width: 560px) {
+      .cafe-tools {
+        flex-direction: column;
+      }
+
+      .cafe-tools input,
+      .cafe-tools select {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">KYRGYZ <span>TOUR</span></a>
+  <nav class="main-nav">
+    <a href="index.html">Главная</a>
+    <a href="places.html">Достопримечательности</a>
+    <a href="culture.html">Культура</a>
+    <a href="activities.html">Активный отдых</a>
+    <a class="active" href="cafes.html">Кафе</a>
+    <a href="about.html">О нас</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero cafes-hero">
+    <div class="page-hero-content">
+      <span class="eyebrow">Вкус Кыргызстана</span>
+      <h1>Кафе и рестораны Кыргызстана</h1>
+      <p>Открой национальную кухню, уютные кафе и интересные места для отдыха.</p>
+    </div>
+  </section>
+
+  <section class="page-section">
+
+    <div class="section-heading">
+      <span class="eyebrow">Где отдохнуть?</span>
+      <h2>Места для вкусного отдыха</h2>
+    </div>
+
+    <p class="cafe-intro">
+      В Кыргызстане можно попробовать традиционные блюда,
+      выпить ароматный чай и насладиться гостеприимной атмосферой.
+    </p>
+
+    <div class="cafe-tools">
+      <input
+        type="search"
+        id="cafeSearch"
+        placeholder="Поиск кафе или кухни..."
+      >
+
+      <select id="cafeFilter">
+        <option value="all">Все заведения</option>
+        <option value="restaurant">Рестораны</option>
+        <option value="cafe">Кафе</option>
+        <option value="tea">Чайханы</option>
+        <option value="national">Национальная кухня</option>
+      </select>
+    </div>
+
+    <div class="info-grid" id="cafeGrid">
+
+      <article class="info-card cafe-card"
+        data-type="national"
+        data-search="бешбармак национальная кухня кыргызская еда">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Традиционная еда">
+        <div class="info-card-body">
+          <span class="cafe-label">Национальная кухня</span>
+          <h3>Кыргызская кухня</h3>
+          <p>Попробуй бешбармак, боорсоки, куурдак, манты и другие традиционные блюда.</p>
+        </div>
+      </article>
+
+      <article class="info-card cafe-card"
+        data-type="tea"
+        data-search="чайхана чай самовар восточная атмосфера">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=900" alt="Чай">
+        <div class="info-card-body">
+          <span class="cafe-label">Чайханы</span>
+          <h3>Восточная чайхана</h3>
+          <p>Место, где можно спокойно отдохнуть, выпить чай и провести время с близкими.</p>
+        </div>
+      </article>
+
+      <article class="info-card cafe-card"
+        data-type="cafe"
+        data-search="кофейня кофе десерты выпечка">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900" alt="Кофейня">
+        <div class="info-card-body">
+          <span class="cafe-label">Кафе</span>
+          <h3>Уютные кофейни</h3>
+          <p>Кофе, десерты, выпечка и приятная атмосфера для отдыха.</p>
+        </div>
+      </article>
+
+      <article class="info-card cafe-card"
+        data-type="restaurant"
+        data-search="ресторан семейный обед ужин">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Ресторан">
+        <div class="info-card-body">
+          <span class="cafe-label">Рестораны</span>
+          <h3>Семейные рестораны</h3>
+          <p>Просторные залы, разнообразное меню и места для семейного отдыха.</p>
+        </div>
+      </article>
+
+      <article class="info-card cafe-card"
+        data-type="cafe"
+        data-search="кафе горы природа терраса">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900" alt="Кафе">
+        <div class="info-card-body">
+          <span class="cafe-label">Кафе</span>
+          <h3>Кафе для отдыха</h3>
+          <p>Уютные места, где можно перекусить после прогулок и путешествий.</p>
+        </div>
+      </article>
+
+      <article class="info-card cafe-card"
+        data-type="national"
+        data-search="национальные блюда лагман манты самса">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900" alt="Еда">
+        <div class="info-card-body">
+          <span class="cafe-label">Национальная кухня</span>
+          <h3>Вкусный обед</h3>
+          <p>Познакомься с разнообразием кыргызской и центральноазиатской кухни.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="cafe-empty" id="cafeEmpty">
+      <h3>Ничего не найдено</h3>
+      <p>Попробуй изменить поисковый запрос или фильтр.</p>
+    </div>
+
+    <div class="notice">
+      <h3>Открой вкус Кыргызстана!</h3>
+      <p>Путешествие — это не только красивые места, но и новые вкусы, традиции и впечатления.</p>
+      <a href="culture.html" class="page-button">Узнать о культуре</a>
+    </div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 KYRGYZ TOUR. Открой красоту Кыргызстана!</p>
+</footer>
+
+<script>
+  const searchInput = document.getElementById("cafeSearch");
+  const filterSelect = document.getElementById("cafeFilter");
+  const cards = document.querySelectorAll(".cafe-card");
+  const emptyMessage = document.getElementById("cafeEmpty");
+
+  function filterCafes() {
+    const search = searchInput.value.toLowerCase().trim();
+    const type = filterSelect.value;
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const cardType = card.dataset.type;
+      const cardText = card.dataset.search.toLowerCase();
+
+      const matchesType = type === "all" || cardType === type;
+      const matchesSearch = cardText.includes(search);
+
+      if (matchesType && matchesSearch) {
+        card.hidden = false;
+        visibleCount++;
+      } else {
+        card.hidden = true;
+      }
+    });
+
+    emptyMessage.classList.toggle("visible", visibleCount === 0);
+  }
+
+  searchInput.addEventListener("input", filterCafes);
+  filterSelect.addEventListener("change", filterCafes);
+</script>
+
+</body>
+</html>
